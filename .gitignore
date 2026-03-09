@@ -1,0 +1,26 @@
+# Maven build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# VS Code (optional, but excludes workspace settings)
+.vscode/
+
+# Karate-specific reports and logs
+karate-reports/
+karate-reports_*/
+*.karate-json.txt
+logback-test.xml  # If you don't want test logs pushed
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Node modules (if any JS dependencies)
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
